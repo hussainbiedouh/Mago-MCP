@@ -8,12 +8,33 @@ A Model Context Protocol (MCP) server that provides Mago PHP linter, formatter, 
 - **mago_format** - Format PHP code with mago
 - **mago_analyze** - Static analysis for bug detection
 
+## Prerequisites
+
+- **Mago** - The PHP toolchain (linter, formatter, analyzer)
+
+  Install via one of:
+
+  ```bash
+  # macOS/Linux (recommended)
+  curl --proto '=https' --tlsv1.2 -sSf https://carthage.software/mago.sh | bash
+
+  # Specific version
+  curl --proto '=https' --tlsv1.2 -sSf https://carthage.software/mago.sh | bash -s -- --version=1.18.1
+
+  # Via Homebrew (macOS/Linux)
+  brew install mago
+
+  # Via Cargo (if you have Rust installed)
+  cargo install mago-linter mago-formatter mago-analyzer
+  ```
+
+  Or download from: https://github.com/carthage-software/mago/releases
+
+  Note: This MCP server expects `mago.exe` (Windows) or `mago` (Unix) to be in your PATH or at:
+  - `C:\Users\<you>\.config\opencode\tools\mago.exe`
+  - Or any location in your PATH
+
 ## Installation
-
-### Prerequisites
-
-- Python 3.10+
-- [Mago](https://github.com/carthage-software/mago) installed
 
 ### Setup
 
