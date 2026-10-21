@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mago-mcp": {
+      "type": "stdio",
+      "command": "C:\\path\\to\\Mago-MCP\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "mago_mcp"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
